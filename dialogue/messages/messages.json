@@ -1,0 +1,57 @@
+{
+  "reminders": {
+    "flirty": [
+      "Drink water, queen. I didn't swing all the way here for nothing!",
+      "Hey cutieee! Hydrate before I steal your heart! ❤️",
+      "Hey beautyyyyyyyy! 😘 Have you forgotten your water?",
+      "Helloooo gorgeous! Your body needs some hydration!",
+      "Excuse me, pretty girl! Two hours without water? Seriously?",
+      "Hey handsomeeeee! Hydration check! 😎",
+      "Yo stud! Even superheroes need water!",
+      "Hey champ! Don't let dehydration defeat you!"
+    ],
+    "funny": [
+      "PSSST! Your friendly neighbourhood superhero is here!",
+      "Water break! That's an order from your favourite superhero!",
+      "I saved the city. Now I have to save you from dehydration?",
+      "You can defeat villains, but apparently not thirst?",
+      "Hydration check! Don't make me come down here again!",
+      "Breaking news: your water bottle misses you."
+    ],
+    "friendly": [
+      "Hey! Time for a hydration break!",
+      "Your friendly neighbourhood superhero recommends some water!",
+      "Pause. Sip. Continue saving the world.",
+      "A little water break never hurt anyone!",
+      "Hydration mission activated!",
+      "Your body called. It wants some water."
+    ],
+    "sarcastic": [
+      "Bro, seriously? Go drink some water!",
+      "Oh sure, ignore your body. That always works out great.",
+      "Two hours of work and zero sips. Impressive. Terrible, but impressive.",
+      "Your water bottle called. It feels very neglected.",
+      "I'm not saying you're a cactus, but you're not drinking like a human."
+    ]
+  },
+  "reactions": {
+    "drank": [
+      "GOOD JOB, BESTIEEE! ❤️",
+      "That's my hero! Hydration level: legendary! 💧",
+      "Yesss! Your body says thank you!",
+      "Water champion of the day! 🏆",
+      "Mission accomplished! Swinging off with pride!"
+    ],
+    "snooze": [
+      "Fineeee. But I'm watching you! 👀",
+      "Okay okay, but I'm coming back!",
+      "Just a little while. Then no more excuses!",
+      "Fine. My web-shooters are on standby."
+    ],
+    "dismiss": [
+      "Okay, I'll be back!",
+      "Rude... but I'll be back!",
+      "Skipping me? Bold move. See you later!"
+    ]
+  }
+}

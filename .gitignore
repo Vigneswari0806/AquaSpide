@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.db
+*.db-wal
+*.db-shm
+*.lock
+build/
+dist/
+.vscode/
+
+# Image artwork stays out of the repo unless you made it yourself
+assets/character/*.png
