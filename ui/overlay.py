@@ -17,6 +17,8 @@ INK = QColor("#1c0b0b")
 BTN_YES = QColor("#1fa9d6")
 BTN_LATER = QColor("#eceff3")
 
+POSE = "dangle"      # "dangle" (upright, holding roses) or "hang" (upside down)
+
 
 class OverlayWindow(QWidget):
     """Transparent always-on-top window: the hero hangs on a web and talks.
@@ -31,14 +33,15 @@ class OverlayWindow(QWidget):
 
     WIDTH = 560
     HEIGHT = 540
-    ANCHOR_X = 420            # x of the web (hero hangs on the right side)
+    ANCHOR_X = 480            # x of the web (hero hangs on the right side)
     MAX_DROP = 180            # how far the web line extends (pixels)
     SWAY_DEGREES = 6.0
     MARGIN = 24               # gap from the screen edge
     SPRITE_HEIGHT = 300
 
     BUBBLE_W = 270
-    BUBBLE_TOP = 120
+    BUBBLE_GAP = 175          # space between the bubble and the web
+    BUBBLE_TOP = 130
     PAD = 14
     IDLE_TIMEOUT_MS = 60_000  # no reply for this long = "remind me later"
 
@@ -172,7 +175,7 @@ class OverlayWindow(QWidget):
             QRect(0, 0, inner_w, 2000), Qt.TextWordWrap, self._text
         ).height()
 
-        x = self.ANCHOR_X - 110 - self.BUBBLE_W
+        x = self.ANCHOR_X - self.BUBBLE_GAP - self.BUBBLE_W
         y = self.BUBBLE_TOP
         self._text_rect = QRectF(x + self.PAD, y + self.PAD, inner_w, text_h)
         bottom = y + self.PAD + text_h
@@ -365,8 +368,10 @@ class OverlayWindow(QWidget):
             if self._expression == "love":
                 self._draw_hearts(p, sprite.height() * 0.9)
         else:
-            p.rotate(180)
-            draw_spider(p, self._expression, math.sin(self._phase * 3), self._blink)
+            if POSE == "hang":
+                p.rotate(180)       # drawn upright, so flip him upside down
+            draw_spider(p, self._expression, math.sin(self._phase * 3),
+                        self._blink, POSE)
         p.restore()
 
         self._paint_bubble(p)
